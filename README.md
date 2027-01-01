@@ -31,3 +31,7 @@ It is a separate program from the Delphi RoboCopyUI and keeps its own jobs in
 - Jobs run on their own: closing the window does not stop them, and the next start reconnects.
 - The mouse wheel scrolls the log after you click in it (BlackBox sends the wheel to the focused control).
 - Not included: log history, size estimate and progress bar, tray icon, drag and drop.
+
+## Licence of included software
+
+The exe contains parts of BlackBox; see `THIRD-PARTY-NOTICES.txt`.
